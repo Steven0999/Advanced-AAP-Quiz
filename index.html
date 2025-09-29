@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HTML + CSS + JS Quiz</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- App Shell -->
+  <div id="app">
+    <!-- Home Screen -->
+    <section id="home-screen" class="card show" aria-labelledby="home-title">
+      <h1 id="home-title">Frontend Fundamentals Quiz</h1>
+      <p class="muted">
+        Mix of single answer, multiple answers, and free-text questions. No timer. Explanations included.
+      </p>
+      <button id="start-btn" class="btn primary">Start Quiz</button>
+    </section>
+
+    <!-- Quiz Screen -->
+    <section id="quiz-screen" class="card" aria-live="polite" aria-atomic="true">
+      <header class="quiz-header">
+        <div id="progress" class="progress">Question <span id="q-num">1</span>/<span id="q-total">1</span></div>
+        <button id="home-btn" class="btn ghost" aria-label="Back to home">Home</button>
+      </header>
+
+      <div id="question-container">
+        <h2 id="question-text"></h2>
+        <form id="answer-form" novalidate></form>
+      </div>
+
+      <div id="feedback" class="feedback" role="status" aria-live="polite"></div>
+
+      <footer class="controls">
+        <button id="submit-btn" class="btn" disabled>Submit</button>
+        <button id="next-btn" class="btn primary" disabled>Next</button>
+      </footer>
+    </section>
+
+    <!-- Results Screen -->
+    <section id="results-screen" class="card" aria-labelledby="results-title">
+      <h2 id="results-title">Results</h2>
+      <p id="score-line"></p>
+      <details class="summary">
+        <summary>Review answers</summary>
+        <ol id="review-list"></ol>
+      </details>
+      <div class="results-actions">
+        <button id="restart-btn" class="btn primary">Restart Quiz</button>
+        <button id="home2-btn" class="btn ghost">Home</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
